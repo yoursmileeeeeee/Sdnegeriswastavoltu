@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran SD NEGERI SWASTA VOLTU</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f7fafc;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .facility-icon {
+            width: 64px;
+            height: 64px;
+            background-color: #3b82f6;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+        }
+        
+        .registration-form {
+            background-color: #ffffff;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <img src="https://placehold.co/100x100" alt="Logo SD Negeri Swasta Voltu" class="h-10 w-10 rounded-full">
+                        <span class="ml-2 text-xl font-bold text-blue-600">SD NEGERI SWASTA VOLTU</span>
+                    </div>
+                </div>
+                <div class="hidden sm:ml-6 sm:flex sm:items-center space-x-8">
+                    <a href="#about" class="text-gray-600 hover:text-blue-600 px-3 py-2 text-sm font-medium">Tentang Sekolah</a>
+                    <a href="#facilities" class="text-gray-600 hover:text-blue-600 px-3 py-2 text-sm font-medium">Fasilitas</a>
+                    <a href="#register" class="text-gray-600 hover:text-blue-600 px-3 py-2 text-sm font-medium">Pendaftaran</a>
+                    <a href="#announcement" class="text-gray-600 hover:text-blue-600 px-3 py-2 text-sm font-medium">Pengumuman</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-gradient text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h1 class="text-4xl md:text-5xl font-bold mb-4">Selamat Datang di SD NEGERI SWASTA VOLTU</h1>
+                    <p class="text-xl mb-8">Sekolah Terbesar di Dunia dengan Fasilitas Lengkap dan Pendidikan Berkualitas</p>
+                    <a href="#register" class="bg-white text-blue-600 font-bold py-3 px-6 rounded-lg hover:bg-blue-50 transition duration-300">Daftar Sekarang</a>
+                </div>
+                <div class="relative">
+                    <img src="https://placehold.co/800x500" alt="Bangunan megah SD Negeri Swasta Voltu dengan lapangan luas dan fasilitas modern" class="rounded-lg shadow-xl">
+                    <div class="absolute -bottom-6 -right-6 bg-white rounded-lg p-3 shadow-lg hidden md:block">
+                        <div class="flex items-center">
+                            <div class="bg-green-500 rounded-full p-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <div class="ml-3">
+                                <p class="text-xs text-gray-500">Terakreditasi</p>
+                                <p class="font-bold text-gray-900">A+</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About School -->
+    <section id="about" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-2">Sekolah Terbaik di Dunia</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Menginspirasi, Membentuk Karakter, dan Menciptakan Pemimpin Masa Depan</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <div class="mb-8">
+                        <h3 class="text-2xl font-bold text-blue-600 mb-4">Visi</h3>
+                        <p class="text-gray-700">Menjadi pusat pendidikan unggulan yang menghasilkan generasi berkarakter kuat, berwawasan global, dan berkontribusi positif bagi masyarakat dunia.</p>
+                    </div>
+                    <div class="mb-8">
+                        <h3 class="text-2xl font-bold text-blue-600 mb-4">Misi</h3>
+                        <ul class="list-disc list-inside text-gray-700 space-y-2">
+                            <li>Menyelenggarakan pendidikan berbasis karakter dan kompetensi</li>
+                            <li>Membangun lingkungan belajar yang inspiratif dan menantang</li>
+                            <li>Mengembangkan potensi unik setiap siswa secara holistik</li>
+                            <li>Berperan aktif dalam memajukan pendidikan dunia</li>
+                            <li>Menjadi model sekolah masa depan yang berkelanjutan</li>
+                        </ul>
+                    </div>
+                    <div class="mb-8">
+                        <img src="https://placehold.co/800x500" alt="Siswa SD Negeri Swasta Voltu melakukan kegiatan belajar di ruang kelas modern" class="rounded-lg shadow-lg w-full">
+                    </div>
+                </div>
+                <div>
+                    <img src="https://placehold.co/800x500" alt="Area bermain anak di SD Negeri Swasta Voltu yang luas dan aman" class="rounded-lg shadow-lg mb-8">
+                    <div>
+                        <h3 class="text-2xl font-bold text-blue-600 mb-4">Profil Singkat Sekolah</h3>
+                        <p class="text-gray-700 mb-4">SD NEGERI SWASTA VOLTU merupakan sekolah dasar yang berdiri sejak 1985 dan telah tumbuh menjadi sekolah terbesar di dunia dengan kompleks pendidikan seluas 50 hektar.</p>
+                        <p class="text-gray-700 mb-4">Kami memiliki lebih dari 10.000 siswa dari berbagai negara dan 500 tenaga pengajar profesional yang siap memberikan pendidikan terbaik.</p>
+                        <p class="text-gray-700 mb-4">Sebagai sekolah unggulan, kami terus berinovasi dalam metode pengajaran dan infrastruktur pendidikan untuk mempersiapkan siswa menghadapi tantangan masa depan.</p>
+                        <div class="mt-8 grid grid-cols-2 gap-4">
+                            <div class="bg-blue-50 p-4 rounded-lg text-center">
+                                <p class="text-blue-800 font-bold text-2xl">50+</p>
+                                <p class="text-gray-600">Hektar Area</p>
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded-lg text-center">
+                                <p class="text-blue-800 font-bold text-2xl">10K+</p>
+                                <p class="text-gray-600">Siswa</p>
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded-lg text-center">
+                                <p class="text-blue-800 font-bold text-2xl">500+</p>
+                                <p class="text-gray-600">Guru</p>
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded-lg text-center">
+                                <p class="text-blue-800 font-bold text-2xl">100+</p>
+                                <p class="text-gray-600">Lab & Fasilitas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities -->
+    <section id="facilities" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-2">Fasilitas Sekolah</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Lengkap dan Modern untuk Mendukung Proses Belajar Mengajar</p>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-4">
+                        <div class="facility-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-center mt-4 mb-2">Laboratorium Komputer</h3>
+                        <p class="text-gray-600 text-center">5 ruang laboratorium dengan 200 komputer canggih terkoneksi internet</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-4">
+                        <div class="facility-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7v8a2 2 0 002 2h6M8 7V5a2 2 0 012-2h4.586a1 1 0 01.707.293l4.414 4.414a1 1 0 01.293.707V15a2 2 0 01-2 2h-2M8 7H6a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2v-2" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-center mt-4 mb-2">Perpustakaan Digital</h3>
+                        <p class="text-gray-600 text-center">Koleksi 50.000+ buku fisik dan jutaan literatur digital</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-4">
+                        <div class="facility-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-center mt-4 mb-2">Studio Seni</h3>
+                        <p class="text-gray-600 text-center">Ruangan khusus untuk seni lukis, musik, tari, dan teater</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-4">
+                        <div class="facility-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-center mt-4 mb-2">Asrama Siswa</h3>
+                        <p class="text-gray-600 text-center">Penginapan nyaman dengan pengawasan 24 jam untuk siswa</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-4">
+                        <div class="facility-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 7 7 7a7 7 0 0010 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-center mt-4 mb-2">Pusat Sains</h3>
+                        <p class="text-gray-600 text-center">Laboratorium sains lengkap dengan peralatan modern</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-4">
+                        <div class="facility-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-center mt-4 mb-2">Gedung Olahraga</h3>
+                        <p class="text-gray-600 text-center">Stadion berkapasitas 10.000 kursi dan fasilitas olahraga lengkap</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-4">
+                        <div class="facility-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-center mt-4 mb-2">Ruang Terapi</h3>
+                        <p class="text-gray-600 text-center">Konseling psikolog dan terapi untuk mendukung kesehatan mental</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-4">
+                        <div class="facility-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-center mt-4 mb-2">Kolam Renang</h3>
+                        <p class="text-gray-600 text-center">Kolam renang standar olimpiade dengan berbagai fasilitas pendukung</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 grid md:grid-cols-3 gap-6">
+                <div class="relative rounded-lg overflow-hidden h-64">
+                    <img src="https://placehold.co/800x500" alt="Tampak depan gedung sekolah SD Negeri Swasta Voltu yang megah" class="object-cover w-full h-full">
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-70"></div>
+                    <div class="absolute bottom-0 left-0 p-6 text-white">
+                        <h3 class="text-xl font-bold">Gedung Sekolah</h3>
+                    </div>
+                </div>
+                <div class="relative rounded-lg overflow-hidden h-64">
+                    <img src="https://placehold.co/800x500" alt="Lapangan sekolah yang luas dengan fasilitas olahraga lengkap" class="object-cover w-full h-full">
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-70"></div>
+                    <div class="absolute bottom-0 left-0 p-6 text-white">
+                        <h3 class="text-xl font-bold">Lapangan Olahraga</h3>
+                    </div>
+                </div>
+                <div class="relative rounded-lg overflow-hidden h-64">
+                    <img src="https://placehold.co/800x500" alt="Perpustakaan sekolah dengan rak buku tinggi dan ruang baca nyaman" class="object-cover w-full h-full">
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-70"></div>
+                    <div class="absolute bottom-0 left-0 p-6 text-white">
+                        <h3 class="text-xl font-bold">Perpustakaan</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section id="register" class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-2">Formulir Pendaftaran</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Isi data dengan lengkap dan benar untuk proses seleksi</p>
+            </div>
+            
+            <div class="registration-form p-8">
+                <form id="registrationForm">
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label for="fullName" class="block text-sm font-medium text-gray-700 mb-1">Nama Lengkap</label>
+                            <input type="text" id="fullName" name="fullName" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required>
+                        </div>
+                        <div>
+                            <label for="username" class="block text-sm font-medium text-gray-700 mb-1">Username</label>
+                            <input type="text" id="username" name="username" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label for="birthPlace" class="block text-sm font-medium text-gray-700 mb-1">Tempat Lahir</label>
+                            <input type="text" id="birthPlace" name="birthPlace" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required>
+                        </div>
+                        <div>
+                            <label for="birthDate" class="block text-sm font-medium text-gray-700 mb-1">Tanggal Lahir</label>
+                            <input type="date" id="birthDate" name="birthDate" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label for="city" class="block text-sm font-medium text-gray-700 mb-1">Asal Kota</label>
+                            <input type="text" id="city" name="city" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required>
+                        </div>
+                        <div>
+                            <label for="address" class="block text-sm font-medium text-gray-700 mb-1">Alamat Lengkap</label>
+                            <input type="text" id="address" name="address" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="parentsName" class="block text-sm font-medium text-gray-700 mb-1">Nama Orang Tua/Wali</label>
+                        <input type="text" id="parentsName" name="parentsName" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="parentsJob" class="block text-sm font-medium text-gray-700 mb-1">Pekerjaan Orang Tua/Wali</label>
+                        <input type="text" id="parentsJob" name="parentsJob" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="previousSchool" class="block text-sm font-medium text-gray-700 mb-1">Asal Sekolah Sebelumnya</label>
+                        <input type="text" id="previousSchool" name="previousSchool" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500">
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="reason" class="block text-sm font-medium text-gray-700 mb-1">Alasan Memilih SD NEGERI SWASTA VOLTU</label>
+                        <textarea id="reason" name="reason" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required></textarea>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="vision" class="block text-sm font-medium text-gray-700 mb-1">Visi Pribadi</label>
+                        <textarea id="vision" name="vision" rows="2" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required></textarea>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="mission" class="block text-sm font-medium text-gray-700 mb-1">Misi Pribadi</label>
+                        <textarea id="mission" name="mission" rows="2" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required></textarea>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Upload Foto</label>
+                        <div class="mt-1 flex justify-center px-6 pt-5 pb-6 border-2 border-gray-300 border-dashed rounded-md">
+                            <div class="space-y-1 text-center">
+                                <svg class="mx-auto h-12 w-12 text-gray-400" stroke="currentColor" fill="none" viewBox="0 0 48 48" aria-hidden="true">
+                                    <path d="M28 8H12a4 4 0 00-4 4v20m32-12v8m0 0v8a4 4 0 01-4 4H12a4 4 0 01-4-4v-4m32-4l-3.172-3.172a4 4 0 00-5.656 0L28 28M8 32l9.172-9.172a4 4 0 015.656 0L28 28m0 0l4 4m4-24h8m-4-4v8m-12 4h.02" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                                <div class="flex text-sm text-gray-600">
+                                    <label for="photo" class="relative cursor-pointer bg-white rounded-md font-medium text-blue-600 hover:text-blue-500 focus-within:outline-none focus-within:ring-2 focus-within:ring-offset-2 focus-within:ring-blue-500">
+                                        <span>Upload file</span>
+                                        <input id="photo" name="photo" type="file" class="sr-only">
+                                    </label>
+                                    <p class="pl-1">atau drag and drop</p>
+                                </div>
+                                <p class="text-xs text-gray-500">PNG, JPG maksimal 2MB</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center mb-6">
+                        <input id="agreeTerms" name="agreeTerms" type="checkbox" class="h-4 w-4 text-blue-600 focus:ring-blue-500 border-gray-300 rounded" required>
+                        <label for="agreeTerms" class="ml-2 block text-sm text-gray-700">
+                            Saya menyatakan bahwa data yang diisi adalah benar dan bersedia mengikuti proses seleksi penerimaan siswa baru SD NEGERI SWASTA VOLTU
+                        </label>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg transition duration-300">
+                            Kirim Pendaftaran
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Announcement Check -->
+    <section id="announcement" class="py-16 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-2">Cek Pengumuman Hasil Seleksi</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Masukkan kode pendaftaran untuk melihat status seleksi</p>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-lg p-8">
+                <div class="mb-6">
+                    <label for="registrationCode" class="block text-sm font-medium text-gray-700 mb-1">Kode Pendaftaran</label>
+                    <input type="text" id="registrationCode" name="registrationCode" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" placeholder="Masukkan kode yang Anda dapatkan saat pendaftaran">
+                </div>
+                
+                <button id="checkAnnouncementBtn" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg transition duration-300">
+                    Cek Pengumuman
+                </button>
+                
+                <div id="announcementResult" class="mt-8 hidden">
+                    <div class="border-t pt-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-4">Hasil Seleksi Penerimaan Siswa Baru</h3>
+                        
+                        <div class="grid md:grid-cols-2 gap-8 mb-8">
+                            <div>
+                                <img src="https://placehold.co/400x300" alt="Foto siswa yang mendaftar di SD Negeri Swasta Voltu" id="resultPhoto" class="rounded-lg w-full">
+                            </div>
+                            <div>
+                                <div class="bg-blue-50 rounded-lg p-4 mb-4">
+                                    <p class="text-xs text-blue-600">STATUS PENDAFTARAN</p>
+                                    <p class="font-bold text-lg" id="resultStatus">Sedang Diproses</p>
+                                </div>
+                                
+                                <div class="space-y-3">
+                                    <div>
+                                        <p class="text-sm text-gray-500">Nama Lengkap</p>
+                                        <p class="font-medium" id="resultFullName">-</p>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-gray-500">Nomor Pendaftaran</p>
+                                        <p class="font-medium" id="resultRegNumber">-</p>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-gray-500">Asal Kota</p>
+                                        <p class="font-medium" id="resultCity">-</p>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-gray-500">Tanggal Pendaftaran</p>
+                                        <p class="font-medium" id="resultRegDate">-</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <h4 class="text-lg font-bold text-gray-900 mb-2">Informasi Tambahan</h4>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div>
+                                    <p class="text-sm text-gray-500">Alamat</p>
+                                    <p class="font-medium" id="resultAddress">-</p>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-500">Nama Orang Tua/Wali</p>
+                                    <p class="font-medium" id="resultParentsName">-</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="border-t pt-6">
+                            <h4 class="text-lg font-bold text-gray-900 mb-4">Proses Selanjutnya</h4>
+                            <div id="nextStepsAccepted" class="bg-green-50 p-4 rounded-lg mb-4 hidden">
+                                <p class="font-bold text-green-700 mb-2">Selamat! Anda diterima sebagai siswa SD NEGERI SWASTA VOLTU</p>
+                                <p class="text-sm text-gray-700">Proses administrasi dapat dilakukan mulai besok di bagian TU sekolah dengan membawa:</p>
+                                <ul class="list-disc list-inside text-sm text-gray-700 mt-2">
+                                    <li>Fotokopi akta kelahiran</li>
+                                    <li>Fotokopi KK</li>
+                                    <li>Pas foto 3x4 (4 lembar)</li>
+                                    <li>Bukti transfer biaya pendaftaran</li>
+                                </ul>
+                            </div>
+                            
+                            <div id="nextStepsRejected" class="bg-red-50 p-4 rounded-lg mb-4 hidden">
+                                <p class="font-bold text-red-700 mb-2">Mohon maaf, Anda belum berhasil lolos seleksi</p>
+                                <p class="text-sm text-gray-700">Tetap semangat dan terus berjuang untuk pendidikan yang lebih baik.</p>
+                            </div>
+                            
+                            <div id="nextStepsProcessing" class="bg-blue-50 p-4 rounded-lg mb-4">
+                                <p class="font-bold text-blue-700 mb-2">Pendaftaran Anda masih dalam proses seleksi</p>
+                                <p class="text-sm text-gray-700">Hasil akhir akan diumumkan sesuai jadwal yang telah ditentukan.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-lg font-bold mb-4">SD NEGERI SWASTA VOLTU</h3>
+                    <p class="text-gray-400">Sekolah Terbesar di Dunia dengan Fasilitas Lengkap dan Pendidikan Berkualitas</p>
+                </div>
+                <div>
+                    <h4 class="text-base font-bold mb-4">Kontak</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Jl. Pendidikan Nasional No. 1</li>
+                        <li>Kota Pendidikan, Provinsi Voltu</li>
+                        <li>Telp: (021) 12345678</li>
+                        <li>Email: info@sdnswastavoltu.sch.id</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-base font-bold mb-4">Jam Operasional</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Senin-Jumat: 07.00 - 16.00</li>
+                        <li>Sabtu: 08.00 - 12.00</li>
+                        <li>Minggu & Hari Libur: Tutup</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-base font-bold mb-4">Tautan Cepat</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#about" class="hover:text-white">Tentang Kami</a></li>
+                        <li><a href="#facilities" class="hover:text-white">Fasilitas</a></li>
+                        <li><a href="#register" class="hover:text-white">Pendaftaran</a></li>
+                        <li><a href="#announcement" class="hover:text-white">Pengumuman</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2023 SD NEGERI SWASTA VOLTU. Semua Hak Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Registration Success Modal -->
+    <div id="successModal" class="fixed inset-0 bg-gray-600 bg-opacity-50 overflow-y-auto h-full w-full hidden z-50">
+        <div class="relative top-20 mx-auto p-5 border w-96 shadow-lg rounded-md bg-white">
+            <div class="mt-3 text-center">
+                <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-green-100">
+                    <svg class="h-6 w-6 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                    </svg>
+                </div>
+                <h3 class="text-lg leading-6 font-medium text-gray-900 mt-3">Pendaftaran Berhasil!</h3>
+                <div class="mt-2 px-7 py-3">
+                    <p class="text-sm text-gray-500 mb-4">Simpan nomor pendaftaran Anda untuk mengecek pengumuman:</p>
+                    <div class="bg-blue-50 p-3 rounded-md">
+                        <p class="font-mono font-bold text-blue-600" id="registrationNumber">VOLTU-2023-123456</p>
+                    </div>
+                </div>
+                <div class="items-center px-4 py-3">
+                    <button id="okButton" class="px-4 py-2 bg-blue-600 text-white text-base font-medium rounded-md shadow-sm hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        OK
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Simulating registration and announcement check
+        const registrationForm = document.getElementById('registrationForm');
+        const checkAnnouncementBtn = document.getElementById('checkAnnouncementBtn');
+        const announcementResult = document.getElementById('announcementResult');
+        const successModal = document.getElementById('successModal');
+        const okButton = document.getElementById('okButton');
+        
+        // Store registered student data
+        let registeredStudents = [];
+        
+        // Registration form submission
+        registrationForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(registrationForm);
+            const registrationData = {};
+            formData.forEach((value, key) => {
+                registrationData[key] = value;
+            });
+            
+            // Generate random registration number
+            const regNumber = 'VOLTU-' + new Date().getFullYear() + '-' + Math.floor(100000 + Math.random() * 900000);
+            registrationData.regNumber = regNumber;
+            registrationData.regDate = new Date().toLocaleDateString('id-ID');
+            
+            // Randomly determine acceptance status (70% chance accepted)
+            registrationData.status = Math.random() < 0.7 ? 'Diterima' : 'Tidak Diterima';
+            
+            // Store the registration data
+            registeredStudents.push(registrationData);
+            
+            // Show success modal with registration number
+            document.getElementById('registrationNumber').textContent = regNumber;
+            successModal.classList.remove('hidden');
+            
+            // Clear form
+            registrationForm.reset();
+        });
+        
+        // Check announcement button click
+        checkAnnouncementBtn.addEventListener('click', function() {
+            const regCode = document.getElementById('registrationCode').value.trim();
+            
+            if (regCode === '') {
+                alert('Silakan masukkan kode pendaftaran terlebih dahulu');
+                return;
+            }
+            
+            // Find student data
+            const studentData = registeredStudents.find(student => student.regNumber === regCode);
+            
+            if (studentData) {
+                // Fill in the announcement result
+                document.getElementById('resultFullName').textContent = studentData.fullName || '-';
+                document.getElementById('resultRegNumber').textContent = studentData.regNumber;
+                document.getElementById('resultCity').textContent = studentData.city || '-';
+                document.getElementById('resultRegDate').textContent = studentData.regDate;
+                document.getElementById('resultAddress').textContent = studentData.address || '-';
+                document.getElementById('resultParentsName').textContent = studentData.parentsName || '-';
+                
+                document.getElementById('resultStatus').textContent = studentData.status;
+                
+                // Show appropriate next steps
+                document.getElementById('nextStepsAccepted').classList.add('hidden');
+                document.getElementById('nextStepsRejected').classList.add('hidden');
+                document.getElementById('nextStepsProcessing').classList.add('hidden');
+                
+                if (studentData.status === 'Diterima') {
+                    document.getElementById('nextStepsAccepted').classList.remove('hidden');
+                } else if (studentData.status === 'Tidak Diterima') {
+                    document.getElementById('nextStepsRejected').classList.remove('hidden');
+                } else {
+                    document.getElementById('nextStepsProcessing').classList.remove('hidden');
+                }
+                
+                // Show result
+                announcementResult.classList.remove('hidden');
+            } else {
+                alert('Kode pendaftaran tidak ditemukan. Silakan cek kembali.');
+            }
+        });
+        
+        // Close modal
+        okButton.addEventListener('click', function() {
+            successModal.classList.add('hidden');
+        });
+    </script>
+</body>
+</html>
